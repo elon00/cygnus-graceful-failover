@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms cygnus_graceful_failover_reentrancy_blocked
+#print axioms cygnus_graceful_failover_underpaid_rejected
+#print axioms cygnus_graceful_failover_zero_owner_rejected
+#print axioms cygnus_graceful_failover_mint_preserves_cap
+#print axioms cygnus_graceful_failover_mint_conserves_supply_diff
+end LeanVerify
